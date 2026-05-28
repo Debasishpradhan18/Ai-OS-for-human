@@ -1,0 +1,1 @@
+{"error":"Cannot find module 'node-fetch'\nRequire stack:\n- D:\\Ai os for human\\backend\\services\\aiService.js\n- D:\\Ai os for human\\backend\\controllers\\aiController.js\n- D:\\Ai os for human\\backend\\routes\\aiRoutes.js\n- D:\\Ai os for human\\backend\\server.js"}
